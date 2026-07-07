@@ -1,4 +1,4 @@
 # Repo-projects. 
-🐞 Bugs for C# projects. 
+🐞 Bugs for C# projects.  
 📜  Repo for C# projects. 
 
